@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متشکریم | کافه میلان</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts (Vazirmatn) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles and font definition */
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background: #fdf8f0; /* A very light coffee-cream background color */
+        }
+
+        /* A subtle pattern for the background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            z-index: -1;
+        }
+
+        /* Custom shadow and transition for interactive cards */
+        .card {
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        /* Gradient animation for the primary button */
+        .btn-primary {
+            background-image: linear-gradient(to right, #a16207, #ca8a04, #eab308);
+            background-size: 200% auto;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-position: right center; /* change the direction of the change here */
+            color: #fff;
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <div class="container mx-auto px-4 py-8 md:py-16">
+        <div class="max-w-2xl mx-auto text-center">
+
+            <!-- Main Thank You Message -->
+            <header class="mb-12">
+                <img src="https://ardi-the-water.github.io/milancafe/assets/logo.png" alt="لوگو کافه میلان" style="width: 20%;" class="mx-auto mb-6 rounded-full border-4 border-amber-300 shadow-lg">
+                <h1 class="text-4xl md:text-5xl font-black text-amber-900 mb-4 tracking-tight">یک دنیا سپاس🙏❤️</h1>
+                <p class="text-lg md:text-xl text-amber-800">
+                    از اینکه تونستیم میزبان خوبی برای شما باشیم و تجربه عالی را پیش ما داشتید، بی‌نهایت خرسندیم 💖✨
+                </p>
+            </header>
+
+            <!-- Section 1: Share Experience on Balad -->
+            <div class="card bg-white/70 backdrop-blur-sm p-8 rounded-2xl mb-8 border border-amber-200">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4">تجربه‌تان را با دیگران شریک شوید!</h2>
+                <p class="text-gray-600 mb-6">
+                    ممنون می‌شویم تجربه‌تان را با بقیه به اشتراک بگذارید و با زدن لینک زیر به ما امتیاز خوب بدهید تا بقیه عزیزان هم بتوانند از تجربه خوب شما بهره‌مند شوند.
+                </p>
+                <a href="https://balad.ir/p/2mHgp5pEz9gl8h" target="_blank" rel="noopener noreferrer" class="btn-primary inline-block text-white font-bold py-3 px-8 rounded-lg text-lg shadow-md hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                    ثبت امتیاز در بلد
+                </a>
+            </div>
+
+            <!-- Section 2: Instagram -->
+            <div class="card bg-white/70 backdrop-blur-sm p-8 rounded-2xl mb-8 border border-amber-200">
+                 <h2 class="text-2xl font-bold text-gray-800 mb-4">از ما بی‌خبر نمانید!</h2>
+                <p class="text-gray-600 mb-6">
+                    برای اینکه از تخفیف‌ها و پیشنهادهای شگفت‌انگیز ما جا نمانید، صفحه ما را در اینستاگرام دنبال کنید.
+                </p>
+                <a href="https://www.instagram.com/milancafe_kelarabad?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 inline-flex items-center text-white font-bold py-3 px-8 rounded-lg text-lg shadow-md hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                    <!-- Instagram SVG Icon -->
+                    <svg class="w-6 h-6 ml-2" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.024.06 1.378.06 3.808s-.012 2.784-.06 3.808c-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.024.048-1.378.06-3.808.06s-2.784-.012-3.808-.06c-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427C2.013 15.093 2 14.74 2 12.315s.012-2.784.06-3.808c.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.902 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.023.047 1.351.058 3.807.058h.468c2.456 0 2.784-.011 3.807-.058.975-.045 1.504-.207 1.857-.344.467-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.047-1.023.058-1.351.058-3.807v-.468c0-2.456-.011-2.784-.058-3.807-.045-.975-.207-1.504-.344-1.857a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 100 10.27 5.135 5.135 0 000-10.27zm0 1.802a3.333 3.333 0 110 6.666 3.333 3.333 0 010-6.666zm5.338-3.205a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z" clip-rule="evenodd" />
+                    </svg>
+                    دنبال کردن در اینستاگرام
+                </a>
+            </div>
+
+            <!-- Section 3: Telegram Bot -->
+            <div class="card bg-gray-800 text-white p-8 rounded-2xl mb-8 border border-amber-400 overflow-hidden relative">
+                <div class="md:flex md:items-center">
+                    <div class="md:w-1/3 text-center mb-6 md:mb-0">
+                        <img src="https://i.postimg.cc/ZnvxZYb8/Gemini-Generated-Image-gsu91qgsu91qgsu9.png" 
+                             alt="ربات هوشمند کافه میلان" 
+                             class="w-32 h-32 md:w-40 md:h-40 object-cover rounded-full mx-auto border-4 border-amber-400 shadow-lg transform hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div class="md:w-2/3 md:pr-8 text-center md:text-right">
+                        <h2 class="text-2xl font-bold text-amber-300 mb-4">با ربات هوشمند ما صحبت کنید!</h2>
+                        <p class="text-gray-300 mb-6">
+                            برای رزرو میز، دیدن منو یا هر سوال دیگری، ربات هوشمند کافه میلان همیشه آماده کمک به شماست.
+                        </p>
+                        <a href="http://t.me/milancafeBot" target="_blank" rel="noopener noreferrer" class="bg-sky-500 inline-flex items-center text-white font-bold py-3 px-8 rounded-lg text-lg shadow-md hover:bg-sky-600 transform hover:-translate-y-1 transition-all duration-300">
+                            🤖 شروع گفتگو با ربات
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="mt-12 text-center text-gray-500">
+                <p>&copy; <span id="year"></span> کافه میلان. همه حقوق محفوظ است.</p>
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+        // Set current year in the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
